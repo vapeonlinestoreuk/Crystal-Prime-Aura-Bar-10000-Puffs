@@ -19,6 +19,37 @@ Goal: get every page below onto Google page 1. These are standing targets for ev
 5. Anchors: mix brand ("Vape Online Store"), product name ("Hayati Pro Max nic salts"), partial match ("these Elfliq salts") and plain ("this range"). Avoid using the same exact-match anchor twice in a row.
 6. Track every placed link (site, page targeted, anchor, date, price, do-follow yes/no) so the next plan can see which pages already have links.
 
+## Choosing guest post topics (standing rule: every guest post must be able to rank)
+
+The user's goal is that the guest post itself ranks and brings traffic, not only that it carries a link. Never pick a topic just because it sounds nice.
+
+1. Start from demand data, not ideas. Pull Search Console queries (last 28 days, `query, clicks, impressions, position`, impressions >= 40) filtered to question and comparison words (what, how, which, best, vs, flavour, taste). Group close variants into one cluster and add up impressions.
+2. A topic qualifies when:
+   - the cluster has 300+ impressions a month (GSC impressions undercount real UK volume, so this means decent demand);
+   - intent is informational (a question someone wants answered), not a head term like "vape" or "best vapes" that big shops own;
+   - competition looks weak: VOS already ranks around 3-20 without trying, or the results are forums and small blogs;
+   - it fits the host site's niche (beauty blog = hands/nails/lifestyle angle; news site = history/law/business; vape blog = flavours/how-to);
+   - it needs no health claims and nothing that appeals to under-18s (UK CAP rules). Skip "how many cigarettes is a vape", "vaping and muscle growth", quitting claims.
+3. Build the post around the cluster: exact main query in the title and the opening paragraph, close variants as H2s, the remaining questions as an FAQ, 800-1,500 words, a real answer in the first 100 words.
+4. Links go to the target pages below that match the topic (2-3 links, rotate anchors).
+5. Watch for cannibalisation: if VOS's own page already ranks for the cluster, the guest post may compete with it. That is acceptable when the guest post links to VOS, but say so to the user.
+
+### Topic bank (GSC snapshot 27 Nov 2026, last 28 days)
+
+| Cluster | Main queries (impressions, VOS position) | Total impr. | Best host type | Link targets |
+|---|---|---|---|---|
+| Nicotine stains on fingers | how to get nicotine stains off fingers (589, 9.8); how to remove nicotine stains from fingers (558, 10.5); how to get rid of nicotine stains on fingers (280, 10.1) | ~1,570 | Beauty / lifestyle | Homepage, Hayati Pro Max nic salts, Elux Legend nic salts |
+| When were vapes invented | when were vapes invented (3,542, 8.4); which year did vapes come out (165, 16.5); how long have vapes been around (116, 20.2); what year were vapes invented (62, 10.5) | ~3,900 | News / general | Homepage, kits |
+| Lost Mary flavours | lost mary flavours (967, 19.4); lost mary vape flavours (481, 10.8); lost mary bm6000 flavours (465, 17.9); lost mary flavors (369, 20.2); best lost mary flavours (298, 24.3) | ~3,500 | Vape / lifestyle | Lost Mary BM6000 kit, Lost Mary Nera 30K kit, Nera 15K pods |
+| Vape flavours (general) | vape flavours (1,907, 8.9); vapes flavours (373, 4.4); best vape flavours (319, 21.1); ecig flavours (176, 8.0) | ~3,000 | Lifestyle / vape | Nic salts, Hayati pages (competitive head term: use long-tail title) |
+| Hayati flavours | best hayati flavours (508, 10.4); hayati vape flavours (335, 21.3); hayati flavours (317, 25.4); hayati pro max nic salts (465, 23.1); best hayati pro max flavours (188, 10.4) | ~2,000 | Vape / lifestyle | Hayati Pro Ultra kit, Hayati Pro Ultra Plus pods, Hayati Pro Max nic salts |
+| Crystal flavours | crystal bar flavours (334, 24.0); best crystal vape flavours (248, 12.7); crystal liquid flavours (232, 18.4); crystal flavours (229, 14.4) | ~1,800 | Vape / lifestyle | Crystal Pro CP 10K kit and pods, SKE Crystal salts |
+| Burnt vape / burnt coil | how to tell if vape coil is burnt (134, 19.5); how to tell if coil is burnt (114, 12.6); how to tell if a vape is burnt (76, 6.4) | ~510 | Vape / tech | Pod pages (a new pod fixes a burnt taste) |
+| Vape fell in water | my disposable vape fell in water (82, 7.1); what happens if you put a vape in water (43, 5.7); what happens if a vape gets wet (42, 3.6) | ~210 | Tech / lifestyle | Kits, pods |
+| Nicotine pouches comparisons | velo vs nordic spirit (166, 13.7); nordic spirit vs velo (103, 10.8); zyn vs nordic spirit (75, 25.8) | ~400 | Men's lifestyle | Pouch pages (not in main target list) |
+
+Avoid for guest posts: "how many cigarettes is a 600 puff vape" and similar (health comparison), "vaping and muscle growth" (health), snus "stay in your system" (health).
+
 ## Vape kits (snapshot 27 Nov 2026, last 28 days)
 
 | Tier | Page | Impressions | Position | Note |
