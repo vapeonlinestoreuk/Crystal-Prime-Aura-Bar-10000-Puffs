@@ -1,6 +1,6 @@
 ---
 name: vos-link-targets
-description: Long-term backlink target pages for vapeonlinestore.co.uk (nic salts and prefilled pods). Use whenever choosing which VOS pages a guest post, link insertion or sponsored article should link to, planning anchors, or reviewing link-building progress.
+description: Long-term backlink target pages for vapeonlinestore.co.uk (vape kits, prefilled pods and nic salts). Use whenever choosing which VOS pages a guest post, link insertion or sponsored article should link to, planning anchors, or reviewing link-building progress.
 ---
 
 # VOS backlink targets (all-time)
@@ -18,6 +18,25 @@ Goal: get every page below onto Google page 1. These are standing targets for ev
 4. Match the topic. A nic salt article links to nic salt pages; a pod kit article links to pod pages. Keep it natural for the host site.
 5. Anchors: mix brand ("Vape Online Store"), product name ("Hayati Pro Max nic salts"), partial match ("these Elfliq salts") and plain ("this range"). Avoid using the same exact-match anchor twice in a row.
 6. Track every placed link (site, page targeted, anchor, date, price, do-follow yes/no) so the next plan can see which pages already have links.
+
+## Vape kits (snapshot 27 Nov 2026, last 28 days)
+
+| Tier | Page | Impressions | Position | Note |
+|---|---|---|---|---|
+| Top priority | https://vapeonlinestore.co.uk/products/hayati-pro-ultra | 10,143 | 28.3 | Biggest single opportunity on the site |
+| Quick win | https://vapeonlinestore.co.uk/products/crystal-pro-cp-10k | 1,177 | 13.3 | Close to page 1 |
+| Quick win | https://vapeonlinestore.co.uk/products/ske-bar-6k | 178 | 15.4 | Close to page 1 |
+| Quick win | https://vapeonlinestore.co.uk/products/lost-mary-bm6000 | 272 | 20.0 | |
+| Big demand | https://vapeonlinestore.co.uk/products/lost-mary-nera-30k | 1,989 | 34.1 | |
+| Big demand | https://vapeonlinestore.co.uk/products/hayati-pro-max-plus-6000 | 1,464 | 35.3 | |
+| Medium | https://vapeonlinestore.co.uk/products/pyne-pod-click-50k | 580 | 31.4 | |
+| Medium | https://vapeonlinestore.co.uk/products/ivg-pro-10000 | 564 | 25.2 | |
+| Medium | https://vapeonlinestore.co.uk/products/ske-bar-15k-prefilled-pod-kit | 527 | 34.1 | |
+| Medium | https://vapeonlinestore.co.uk/products/hyola-pro-max-8000 | 329 | 35.4 | |
+| Medium | https://vapeonlinestore.co.uk/products/ivg-smart-max-10k | 318 | 35.4 | |
+| Medium | https://vapeonlinestore.co.uk/products/hayati-pro-max-plus-4000 | 316 | 30.2 | |
+
+Pair kits with their pods in the same article where possible (e.g. Crystal Pro CP 10K kit + CP 10K pods, Hayati Pro Ultra kit + Pro Ultra Plus pods, Lost Mary Nera 30K kit + Nera 15K pods).
 
 ## Prefilled pods (snapshot 27 Nov 2026, last 28 days)
 
