@@ -38,6 +38,35 @@ Goal: get every page below onto Google page 1. These are standing targets for ev
 
 Pair kits with their pods in the same article where possible (e.g. Crystal Pro CP 10K kit + CP 10K pods, Hayati Pro Ultra kit + Pro Ultra Plus pods, Lost Mary Nera 30K kit + Nera 15K pods).
 
+## Wholesale top sellers (Shopify net sales, last 90 days to 27 Nov 2026)
+
+Top 20 from https://vapeonlinestore.co.uk/collections/wholesale-vapes by net sales. Best fit for business/trade news sites; pair with the wholesale collection link.
+
+| # | Page | Net sales (GBP) | Orders |
+|---|---|---|---|
+| 1 | Box of 10 Hayati Pro Ultra Plus 25000 Pods: https://vapeonlinestore.co.uk/products/box-of-10-hayati-pro-ultra-plus-pods | 24,635 | 389 |
+| 2 | Box of 10 Hayati Pro Max Plus 6000 Pods: https://vapeonlinestore.co.uk/products/box-of-10-hayati-pro-max-plus-pods | 17,824 | 310 |
+| 3 | Box of 10 Lost Mary BM6000 Pods: https://vapeonlinestore.co.uk/products/box-of-10-lost-mary-bm6000-pods | 12,109 | 225 |
+| 4 | Box of 10 Hayati Pro Ultra Plus 25000 Kit: https://vapeonlinestore.co.uk/products/box-of-10-hayati-pro-ultra-plus-25000 | 8,989 | 94 |
+| 5 | Box of 10 HQD Glow Air 70K Kit: https://vapeonlinestore.co.uk/products/box-of-10-hqd-glow-air-70k | 8,736 | 85 |
+| 6 | Box of 10 Elux Legend 10ml Nic Salts: https://vapeonlinestore.co.uk/products/box-of-10-elux-legend-10ml-nic-salts | 8,135 | 252 |
+| 7 | Box of 10 Hayati Pro Max Plus 6000 Kit: https://vapeonlinestore.co.uk/products/box-of-10-hayati-pro-max-plus-6000 | 7,956 | 103 |
+| 8 | Box of 10 Lost Mary Nera 15K Pods: https://vapeonlinestore.co.uk/products/box-of-10-lost-mary-nera-pods | 6,529 | 122 |
+| 9 | Box of 5 HQD Glow Air 70K Kit: https://vapeonlinestore.co.uk/products/box-of-5-hqd-glow-air-70k | 5,866 | 131 |
+| 10 | Box of 5 Hayati Pro Max Plus 6000 Pods: https://vapeonlinestore.co.uk/products/box-of-5-hayati-pro-max-plus-pods | 5,428 | 150 |
+| 11 | Box of 5 Hayati Pro Ultra Plus 25000 Kit: https://vapeonlinestore.co.uk/products/box-of-5-hayati-pro-ultra-wholesale | 5,410 | 122 |
+| 12 | Box of 10 RELX MaxGo Combo 33000 (clearance): https://vapeonlinestore.co.uk/products/box-of-10-relx-maxgo-combo-33000 | 5,117 | 85 |
+| 13 | Box of 5 Lost Mary BM6000 Pods: https://vapeonlinestore.co.uk/products/box-of-5-lost-mary-bm6000-pods | 3,564 | 111 |
+| 14 | Box of 10 SKE Bar 600 Kit: https://vapeonlinestore.co.uk/products/ske-crystal-600-puffs-20mg-disposable-vape-pack-of-10 | 3,448 | 51 |
+| 15 | Box of 10 Hayati Pro Max 10ml Nic Salts: https://vapeonlinestore.co.uk/products/box-of-10-hayati-pro-max-nic-salts-10ml | 3,124 | 118 |
+| 16 | Box of 10 Hyola Ultra 30K Pods: https://vapeonlinestore.co.uk/products/box-of-10-hyola-ultra-30k-replacement-pods | 3,081 | 44 |
+| 17 | Box of 10 Lost Mary BM6000 Kit: https://vapeonlinestore.co.uk/products/box-of-10-lost-mary-bm6000 | 2,864 | 38 |
+| 18 | Box of 10 Aura Bar Twist 40K Kit: https://vapeonlinestore.co.uk/products/box-of-10-aura-bar-twist-40k | 2,809 | 44 |
+| 19 | Box of 10 Crystal Galaxy Focus 2 30K Pods: https://vapeonlinestore.co.uk/products/box-of-10-crystal-galaxy-focus-2-30k-pods | 2,729 | 45 |
+| 20 | Box of 5 Crystal Pro CP 10K Kit: https://vapeonlinestore.co.uk/products/box-of-5-crystal-pro-cp-10k-pod-kit | 2,646 | 113 |
+
+Not in the wholesale collection but selling strongly as bulk: Box of 10 Crystal Pro CP 10K Pods (GBP 8,744) and Box of 5 Hayati Pro Ultra Plus 25000 Pods (GBP 8,262).
+
 ## Prefilled pods (snapshot 27 Nov 2026, last 28 days)
 
 | Tier | Page | Impressions | Position | Note |
