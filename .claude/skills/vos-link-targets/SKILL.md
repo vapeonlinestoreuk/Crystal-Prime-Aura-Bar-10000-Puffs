@@ -1,0 +1,78 @@
+---
+name: vos-link-targets
+description: Long-term backlink target pages for vapeonlinestore.co.uk (nic salts and prefilled pods). Use whenever choosing which VOS pages a guest post, link insertion or sponsored article should link to, planning anchors, or reviewing link-building progress.
+---
+
+# VOS backlink targets (all-time)
+
+Goal: get every page below onto Google page 1. These are standing targets for every guest post, link insertion and sponsored article, not for one post only.
+
+## How to pick targets for a new article
+
+1. Refresh the numbers first. Pull Google Search Console for the last 28 days with Windsor.ai (connector `searchconsole`, account `https://vapeonlinestore.co.uk/`, fields `page, clicks, impressions, position`, filter `page in [...]`). The snapshot below is from 27 Nov 2026 and goes stale.
+2. Priority order:
+   - Quick wins: position 8-20 with good impressions. One or two links can push these onto page 1.
+   - Big demand: 500+ impressions at position 20-60. These need several links over time.
+   - Low demand: under 50 impressions. Do not spend paid links on these; support them with internal links from the main page instead.
+3. Spread links: never point more than one link from the same site at the same page. Rotate across the list so every Tier 1 page gets links before any page gets a third.
+4. Match the topic. A nic salt article links to nic salt pages; a pod kit article links to pod pages. Keep it natural for the host site.
+5. Anchors: mix brand ("Vape Online Store"), product name ("Hayati Pro Max nic salts"), partial match ("these Elfliq salts") and plain ("this range"). Avoid using the same exact-match anchor twice in a row.
+6. Track every placed link (site, page targeted, anchor, date, price, do-follow yes/no) so the next plan can see which pages already have links.
+
+## Prefilled pods (snapshot 27 Nov 2026, last 28 days)
+
+| Tier | Page | Impressions | Position | Note |
+|---|---|---|---|---|
+| Quick win | https://vapeonlinestore.co.uk/products/crystal-pro-cp-10k-pods | 3,091 | 6.5 | Already page 1; 1-2 links to push to top 3 |
+| Quick win | https://vapeonlinestore.co.uk/products/aladdin-pro-enjoy-x-10000-puffs-prefilled-replacement-pods | 1,096 | 8.2 | Already page 1; protect and push up |
+| Quick win | https://vapeonlinestore.co.uk/products/pixl-duo-12-replacement-pods | 1,945 | 14.0 | Close to page 1 |
+| Big demand | https://vapeonlinestore.co.uk/products/ivg-pro-12-prefilled-replacement-pods | 2,889 | 39.5 | |
+| Big demand | https://vapeonlinestore.co.uk/products/hayati-pro-max-plus-6000-replacement-pods | 2,290 | 41.6 | |
+| Big demand | https://vapeonlinestore.co.uk/products/lost-mary-nera-15k-puffs-prefilled-replacement-pods | 2,263 | 46.6 | |
+| Big demand | https://vapeonlinestore.co.uk/products/hayati-pro-ultra-plus-pods | 904 | 56.4 | |
+| Big demand | https://vapeonlinestore.co.uk/products/pixl-8000-prefilled-pods | 794 | 51.1 | |
+| Medium | https://vapeonlinestore.co.uk/products/oxva-xlim-v3-pods | 495 | 43.1 | |
+| Medium | https://vapeonlinestore.co.uk/products/vaporesso-xros-pods-pack-of-2 | 382 | 32.7 | |
+| Medium | https://vapeonlinestore.co.uk/products/aspire-gotek-x-replacement-pods | 366 | 43.9 | |
+| Medium | https://vapeonlinestore.co.uk/products/ivg-smart-max-pods | 348 | 36.5 | |
+| Medium | https://vapeonlinestore.co.uk/products/pyne-pod-click-10000-puffs-replacement-pods | 138 | 53.3 | |
+| Medium | https://vapeonlinestore.co.uk/products/vaporesso-dojo-blast-10k-pods | 120 | 40.3 | |
+| Low | https://vapeonlinestore.co.uk/products/hyola-pro-max-8000-prefilled-replacement-pods | 1 | 8.0 | Internal links only |
+| Low | https://vapeonlinestore.co.uk/products/ivg-pro-12-zero-nicotine-refill-pods | 3 | 13.3 | Internal links only |
+
+## Nic salts 10ml (snapshot 27 Nov 2026, last 28 days)
+
+| Tier | Page | Impressions | Position | Note |
+|---|---|---|---|---|
+| Quick win | https://vapeonlinestore.co.uk/products/vapes-bars-ghost-salts-10ml-nic-salts | 214 | 13.0 | 1-2 links could reach page 1 |
+| Big demand | https://vapeonlinestore.co.uk/products/hayati-pro-max-nic-salts-10ml-e-liquid | 846 | 28.8 | |
+| Big demand | https://vapeonlinestore.co.uk/products/ske-crystal-salts-10ml | 663 | 42.9 | |
+| Big demand | https://vapeonlinestore.co.uk/products/elfliq-10ml-e-liquid-nic-salts | 627 | 39.1 | |
+| Big demand | https://vapeonlinestore.co.uk/products/elux-legend-10ml-nic-salts | 312 | 34.9 | |
+| Big demand | https://vapeonlinestore.co.uk/products/oxva-ox-passion-10ml-nic-salts-e-liquid | 273 | 39.3 | |
+| Medium | https://vapeonlinestore.co.uk/products/randm-tornado-10ml-nic-salts | 108 | 29.8 | |
+| Medium | https://vapeonlinestore.co.uk/products/ivg-pro-salts-10ml | 74 | 43.2 | |
+| Medium | https://vapeonlinestore.co.uk/products/bar-juice-5000 | 50 | 24.7 | |
+| Low | https://vapeonlinestore.co.uk/products/pixl-10ml-nic-salts | 28 | 31.7 | Internal links only |
+| Low | https://vapeonlinestore.co.uk/products/pyne-pod-10ml | 7 | 7.9 | Internal links only |
+| Low | https://vapeonlinestore.co.uk/products/lost-mary-salts-10ml | 1 | 10.0 | Internal links only |
+| Low | https://vapeonlinestore.co.uk/products/elfliq-10ml-5mg-nic-salts | ~200 across variant URLs | ~20 | Link the 20mg page instead |
+| Low | https://vapeonlinestore.co.uk/products/bar-juice-5000-10ml-5mg-nic-salts | not in top 200 rows | - | Link the 20mg page instead |
+| Low | https://vapeonlinestore.co.uk/products/elux-legend-10ml-5mg-nic-salts | not in top 200 rows | - | Link the 20mg page instead |
+
+## Related pages worth links (not on the user's list, but bigger demand)
+
+| Page | Impressions | Position |
+|---|---|---|
+| https://vapeonlinestore.co.uk/collections/ske-crystal-nic-salts | 2,060 | 40.9 |
+| https://vapeonlinestore.co.uk/collections/bar-juice-5000 | 1,019 | 58.9 |
+| https://vapeonlinestore.co.uk/blogs/vape-guide/top-vape-flavours-bar-juice-5000-and-elux-legend | 994 | 13.3 |
+| https://vapeonlinestore.co.uk/blogs/vape-guide/10-best-10ml-nic-salts-uk | 653 | 20.2 |
+| https://vapeonlinestore.co.uk/blogs/vape-guide/freebase-nicotine-vs-nic-salts | 656 | 20.2 |
+
+## Other standing targets (from earlier work)
+
+- Homepage https://vapeonlinestore.co.uk/ - best anchor "online vape shop" (1,234 impressions, position 16); "vape online" is already position 7.
+- Hayati collection https://vapeonlinestore.co.uk/collections/hayati-pro-max-disposable-vapes - anchor "Hayati vapes".
+- Wholesale https://vapeonlinestore.co.uk/collections/wholesale-vapes - fits business news sites.
+- SKE Crystal CL6000 is being discontinued: do not link it.
