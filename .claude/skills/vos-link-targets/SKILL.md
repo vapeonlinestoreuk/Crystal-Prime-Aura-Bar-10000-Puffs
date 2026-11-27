@@ -151,7 +151,8 @@ Not in the wholesale collection but selling strongly as bulk: Box of 10 Crystal 
 
 ## Other standing targets (from earlier work)
 
-- Homepage https://vapeonlinestore.co.uk/ - best anchor "online vape shop" (1,234 impressions, position 16); "vape online" is already position 7.
+- Homepage https://vapeonlinestore.co.uk/ - best anchor "online vape shop" (1,234 impressions, position 16).
+- GOAL: "vape online" to position 1 (1,518 impressions, GSC average 7.1 on 27 Nov 2026; user sees it around 5th). Give the homepage one link in most guest posts, rotating anchors: "vape online" (inside a sentence, max 1 in 4 links), "Vape Online Store", "buy vapes online", "online vape shop", "vape online UK". Track this query weekly in Search Console.
 - Hayati collection https://vapeonlinestore.co.uk/collections/hayati-pro-max-disposable-vapes - anchor "Hayati vapes".
 - Wholesale https://vapeonlinestore.co.uk/collections/wholesale-vapes - fits business news sites.
 - SKE Crystal CL6000 is being discontinued: do not link it.
