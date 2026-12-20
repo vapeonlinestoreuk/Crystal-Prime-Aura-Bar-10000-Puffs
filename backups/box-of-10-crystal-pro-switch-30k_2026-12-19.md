@@ -71,3 +71,22 @@ The original copy is the same minus those three sections.
 
 The full verbatim HTML of every version is also kept in this session's
 conversation log (Shopify productByIdentifier reads on 2026-12-19).
+
+## Tags removed on 2026-12-20 (80 tags)
+All tags containing "disposable" (except collection-rule tags), all 25000/25k tags
+(except "25000 puff vape"), competitor/store-name tags (IMMYZ, Alectrofag, Mr Pink
+Crystal Galaxy, Crystal Galaxy Focus 30k), "Crystal Pro Switch 30K Vape Kit | Only £11.99 |
+Buy 3 for £35", "disposable vapes tesco", "3000mAh", "25000 tornado".
+
+Kept on purpose (smart collection rules use them): wholesale vape, Crystal Disposable Vapes,
+20000 Puff Disposable Vape, 25000 puff vape, 30000 Puff Disposable Vape,
+40000 Puff Disposable Vape, big crystal bar, Rechargeable Vape, Reusable Vapes,
+Crystal Vapes Box of 10.
+
+## Compare-at price cleared on 2026-12-20
+All 8 variants: compareAtPrice 14.99 -> null (price 66.99 unchanged).
+
+## Option values renamed on 2026-12-20
+"Red Apple Ice /Summer Dream" -> "Red Apple Ice / Summer Dream"
+"Watermelon Ice / Watermelon Bgum" -> "Watermelon Ice / Watermelon Bubblegum"
+"Gummy Bear /Hubba Bubba" -> "Gummy Bear / Hubba Bubba"
