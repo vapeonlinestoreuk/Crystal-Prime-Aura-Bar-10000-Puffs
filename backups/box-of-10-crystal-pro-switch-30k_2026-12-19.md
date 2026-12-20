@@ -90,3 +90,7 @@ All 8 variants: compareAtPrice 14.99 -> null (price 66.99 unchanged).
 "Red Apple Ice /Summer Dream" -> "Red Apple Ice / Summer Dream"
 "Watermelon Ice / Watermelon Bgum" -> "Watermelon Ice / Watermelon Bubblegum"
 "Gummy Bear /Hubba Bubba" -> "Gummy Bear / Hubba Bubba"
+
+## 2026-12-20: 20000/25000/40000 puff tags
+Removed, then added back on Raj's instruction. Tags "20000 Puff Disposable Vape",
+"25000 puff vape" and "40000 Puff Disposable Vape" stay; product stays in those 3 collections.
