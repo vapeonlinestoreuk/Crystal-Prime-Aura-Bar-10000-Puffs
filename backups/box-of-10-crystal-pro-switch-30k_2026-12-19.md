@@ -94,3 +94,10 @@ All 8 variants: compareAtPrice 14.99 -> null (price 66.99 unchanged).
 ## 2026-12-20: 20000/25000/40000 puff tags
 Removed, then added back on Raj's instruction. Tags "20000 Puff Disposable Vape",
 "25000 puff vape" and "40000 Puff Disposable Vape" stay; product stays in those 3 collections.
+
+## custom.product_faqs before 2026-12-20 rewrite (metafield gid://shopify/Metafield/194542765736185)
+4 FAQs under H2 "FAQs – People Also Ask":
+1. Can I switch flavours while using the Crystal Pro Switch 30K pod kit? — Yes. Dual-flavour pod system with a slide switch, change between two flavours instantly without replacing the pod.
+2. How many days will one Crystal Pro Switch 30K last? — Up to 30,000 puffs, several days or even weeks depending on use.
+3. Is the Crystal Pro Switch 30K vape legal and safe in the UK? — Fully TPD compliant, nic salt, leak-resistant pods, compliant packaging.
+4. Does the Crystal Pro Switch 30K come prefilled and ready to use? — Prefilled 2ml pod and dual 10ml refill containers. "No manual refilling is required."
