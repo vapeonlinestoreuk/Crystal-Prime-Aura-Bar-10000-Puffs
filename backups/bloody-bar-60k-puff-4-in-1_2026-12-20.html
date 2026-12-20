@@ -1,0 +1,739 @@
+<style>
+        /* ===== BASE RESET & THEME OVERRIDE ===== */
+        .product-article-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px 15px;
+            font-family: inherit;
+            color: #1a1a1a;
+            line-height: 1.6;
+        }
+        .product-article-wrapper h2 {
+            font-weight: 700;
+            margin-top: 40px;
+            margin-bottom: 16px;
+        }
+        .product-article-wrapper h3 {
+            font-weight: 600;
+            margin-top: 30px;
+            margin-bottom: 12px;
+        }
+        .product-article-wrapper h4 {
+            font-weight: 600;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        .product-article-wrapper p {
+            margin-bottom: 16px;
+        }
+        .product-article-wrapper ul, .product-article-wrapper ol {
+            margin-bottom: 20px;
+            padding-left: 25px;
+        }
+        .product-article-wrapper li {
+            margin-bottom: 8px;
+        }
+        .product-article-wrapper a {
+            color: #0053a0;
+            text-decoration: underline;
+            text-underline-offset: 2px;
+        }
+        .product-article-wrapper a:hover {
+            color: #003366;
+        }
+        strong {
+            font-weight: 700;
+        }
+
+        /* ===== TABLE STYLING ===== */
+        .table-wrapper {
+            overflow-x: auto;
+            margin: 20px 0 30px 0;
+            border-radius: 10px;
+            border: 1px solid #e5e5e5;
+        }
+        .table-wrapper table {
+            min-width: 700px;
+            width: 100%;
+            white-space: nowrap;
+            border-collapse: collapse;
+            font-size: inherit;
+        }
+        .table-wrapper table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .table-wrapper table tr:last-child td {
+            border-bottom: none;
+        }
+        .table-wrapper table tr:first-child td {
+            background-color: #f7f7f7;
+            font-weight: 700;
+            border-bottom: 2px solid #ddd;
+        }
+
+        /* ===== FEATURE GRID ===== */
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 20px 0 30px 0;
+        }
+        .feature-grid .feature-item {
+            background: #f9f9f9;
+            padding: 20px 18px;
+            border-radius: 12px;
+            border-left: 4px solid #0053a0;
+        }
+        .feature-grid .feature-item strong {
+            display: block;
+            font-size: 1.1em;
+            margin-bottom: 4px;
+        }
+        .feature-grid .feature-item span {
+            font-size: 0.95em;
+            color: #333;
+        }
+
+        /* ===== DEAL BANNER ===== */
+        .deal-banner {
+            background: linear-gradient(135deg, #0053a0, #003366);
+            color: #fff;
+            padding: 14px 20px;
+            border-radius: 10px;
+            text-align: center;
+            font-weight: 700;
+            font-size: 1.3em;
+            margin: 10px 0 20px 0;
+        }
+        .deal-banner span {
+            background: #ffd700;
+            color: #1a1a1a;
+            padding: 2px 14px;
+            border-radius: 20px;
+            margin: 0 8px;
+        }
+
+        /* ===== TIP / WARNING / NOTE BOXES ===== */
+        .tip-box {
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #f5a623;
+            background: #fff9ee;
+        }
+        .warning-box {
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #d0021b;
+            background: #fff5f5;
+        }
+        .note-box {
+            padding: 16px 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+            border-left: 5px solid #4a90e2;
+            background: #f0f7ff;
+        }
+
+        /* ===== FAQ ACCORDION (CSS ONLY) ===== */
+        .faq-accordion {
+            margin: 20px 0 10px 0;
+            border-top: 2px solid #eaeaea;
+        }
+        .faq-accordion details {
+            border-bottom: 1px solid #eaeaea;
+            padding: 8px 0;
+        }
+        .faq-accordion summary {
+            cursor: pointer;
+            font-weight: 600;
+            padding: 12px 8px 12px 0;
+            list-style: none;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: inherit;
+        }
+        .faq-accordion summary::-webkit-details-marker {
+            display: none;
+        }
+        .faq-accordion summary::after {
+            content: "+";
+            font-size: 1.5em;
+            font-weight: 300;
+            color: #0053a0;
+            transition: transform 0.3s ease;
+            line-height: 1;
+        }
+        .faq-accordion details[open] summary::after {
+            content: "−";
+        }
+        .faq-accordion details summary h4 {
+            display: inline;
+            font-weight: 600;
+            margin: 0;
+            padding: 0;
+            font-size: inherit;
+        }
+        .faq-accordion details .faq-answer {
+            padding: 0 8px 16px 8px;
+            margin: 0;
+        }
+        .faq-accordion details .faq-answer p {
+            margin: 0;
+            padding: 0;
+            font-size: inherit;
+        }
+
+        /* ===== SECTION SEPARATION ===== */
+        .section-divider {
+            margin: 50px 0 30px 0;
+            border-bottom: 2px solid #f0f0f0;
+        }
+
+        /* ===== FLAVOUR GRID ===== */
+        .flavour-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px 30px;
+            margin: 15px 0 20px 0;
+        }
+        .flavour-grid .flavour-item {
+            padding: 6px 0;
+            border-bottom: 1px dashed #efefef;
+        }
+
+        /* ===== WHOLESALE BOX ===== */
+        .wholesale-box {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin: 25px 0 30px 0;
+        }
+        .wholesale-box .wholesale-item {
+            background: #f7faff;
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid #dde9f5;
+            text-align: center;
+        }
+        .wholesale-box .wholesale-item strong {
+            display: block;
+            font-size: 1.2em;
+            margin-bottom: 4px;
+        }
+        .wholesale-box .wholesale-item .price {
+            font-size: 1.1em;
+            color: #0053a0;
+            font-weight: 700;
+        }
+
+        /* ===== COMPARISON TABLE ===== */
+        .comparison-table table {
+            min-width: 700px;
+            width: 100%;
+            white-space: nowrap;
+            border-collapse: collapse;
+            font-size: inherit;
+        }
+        .comparison-table table td {
+            padding: 12px 16px;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .comparison-table table tr:first-child td {
+            background-color: #f7f7f7;
+            font-weight: 700;
+            border-bottom: 2px solid #ddd;
+        }
+
+        /* ===== CUSTOMER REVIEWS ===== */
+        .review-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin: 20px 0 30px 0;
+        }
+        .review-grid .review-item {
+            background: #f9f9f9;
+            padding: 18px 20px;
+            border-radius: 12px;
+            border: 1px solid #e5e5e5;
+        }
+        .review-grid .review-item .stars {
+            color: #f5a623;
+            font-size: 1.1em;
+            margin-bottom: 4px;
+        }
+        .review-grid .review-item .review-text {
+            font-style: italic;
+            margin-bottom: 4px;
+        }
+        .review-grid .review-item .review-author {
+            font-weight: 600;
+            font-size: 0.9em;
+            color: #555;
+        }
+
+        /* ===== MOBILE RESPONSIVE ===== */
+        @media (max-width: 1024px) {
+            .feature-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+            .flavour-grid {
+                grid-template-columns: 1fr;
+            }
+            .wholesale-box {
+                grid-template-columns: 1fr 1fr;
+            }
+            .review-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .product-article-wrapper {
+                padding: 10px 8px;
+            }
+            .feature-grid {
+                grid-template-columns: 1fr;
+            }
+            .wholesale-box {
+                grid-template-columns: 1fr;
+            }
+            .review-grid {
+                grid-template-columns: 1fr;
+            }
+            .deal-banner {
+                font-size: 1em;
+                padding: 10px 15px;
+            }
+        }
+    </style>
+<div class="product-article-wrapper">
+<div class="deal-banner">🔥 <span>£10.99</span> EACH | ANY 3 FOR £30 | 4 FLAVOURS, 60K PUFFS!</div>
+<div class="product-layout">
+<div class="image-sticky"><img src="https://cdn.shopify.com/s/files/1/0652/2630/9881/files/bloody-bar-60k-puff-4-in-1-pod-kit-price-offer.webp?v=1791461338" alt="Bloody Bar 60K Puff 4-in-1 Pod Kit Price Offer"></div>
+<div class="content-scroll">
+<h2>Bloody Bar 60K 4-in-1 Pod Vape Kit – 60,000 Puffs, USB-C, OLED Display</h2>
+<p>If you want a vape kit that is <strong>long-lasting, powerful, and full of flavour</strong>, the Bloody Bar 60K vape kit is built for you. With a massive <strong><a href="https://vapeonlinestore.co.uk/collections/60k-puff-vape" target="_blank">60,000 puff vape</a> kit</strong> capacity, a smart <strong>4-in-1 Pod Vape Kit UK</strong> design, and a smooth <strong>Mouth to Lung (MTL) vaping style</strong>, this kit is one of the most advanced yet easy-to-use options available.</p>
+<p>The Bloody Bar 60K prefilled pod system comes with <strong>refillable pods</strong>, a <strong>mesh coil</strong> for strong flavour, and an <strong>OLED display</strong> that shows battery and puff count. With <strong>USB-C charging</strong> and a compact ergonomic design, this kit delivers everything vapers want in one stylish device.</p>
+<p>Available now at <strong>Vape Online Store</strong> for <strong>£10.99</strong> each, or mix and match <strong><a href="https://vapeonlinestore.co.uk/collections/3-for-30-disposable-vapes" target="_blank">any 3 for £30</a></strong> (just £10 per kit).</p>
+<div class="note-box">
+<strong>🔥 Why vapers are switching:</strong> The Bloody Bar 60K gives you <strong>up to 60,000 puffs</strong>, which is <strong>100× more than a standard 600-puff disposable</strong>. At around <strong>£0.00018 per puff</strong> (about £0.00017 on the 3 for £30 deal), it's one of the most cost-effective high-capacity pod kits in the UK.</div>
+</div>
+</div>
+<div class="section-divider"><br></div>
+<div class="product-layout">
+<div class="image-sticky"><img src="https://cdn.shopify.com/s/files/1/0652/2630/9881/files/Bloody_Bar_60K_Puff_4-in-1_Pod_Kit_Key_Features.jpg?v=1785514184" alt="Bloody Bar 60K Puff 4-in-1 Pod Kit Key Features"></div>
+<div class="content-scroll">
+<h2>Why Choose the Bloody Bar 60K Prefilled Pod Kit?</h2>
+<div class="feature-grid">
+<div class="feature-item">
+<strong>💨 60,000 Puffs</strong><span>One kit gives you up to 60,000 puffs (realistically 40,000–55,000 depending on draw length).</span>
+</div>
+<div class="feature-item">
+<strong>🔄 4-in-1 Twist System</strong><span>Four flavours in one device. Twist to switch instantly — no pod swapping needed. </span>
+</div>
+<div class="feature-item">
+<strong>🔋 650mAh Battery</strong><span>Rechargeable via USB-C. Lasts 1-2 days of moderate use. Charges in under an hour.</span>
+</div>
+<div class="feature-item">
+<strong>📱 OLED Display</strong><span>Shows battery level and pod status in real time. </span>
+</div>
+<div class="feature-item">
+<strong>🔒 GEN II Mesh Coil</strong><span>Advanced mesh coil technology for richer flavour and smoother vapour. </span>
+</div>
+<div class="feature-item">
+<strong>⚖️ TPD Compliant</strong><span>Fully legal for UK sale and use. 48ml total e-liquid across four 2ml pods. </span>
+</div>
+</div>
+<div class="table-wrapper">
+<table>
+<tbody>
+<tr>
+<td><strong>Feature</strong></td>
+<td><strong>Details</strong></td>
+</tr>
+<tr>
+<td>Puff Count</td>
+<td>Up to 60,000 (realistically 40,000–55,000)</td>
+</tr>
+<tr>
+<td>Battery Capacity</td>
+<td>650mAh rechargeable</td>
+</tr>
+<tr>
+<td>Charging</td>
+<td>USB-C fast charging</td>
+</tr>
+<tr>
+<td>Pod System</td>
+<td>4-in-1 twist-to-switch</td>
+</tr>
+<tr>
+<td>E-Liquid Capacity</td>
+<td>48ml total (4x2ml pods + 4x10ml refills)</td>
+</tr>
+<tr>
+<td>Nicotine Strength</td>
+<td>20mg nicotine salt</td>
+</tr>
+<tr>
+<td>Coil Type</td>
+<td>GEN II mesh coil</td>
+</tr>
+<tr>
+<td>Display</td>
+<td>OLED display</td>
+</tr>
+<tr>
+<td>Activation</td>
+<td>Draw-activated</td>
+</tr>
+<tr>
+<td>Vaping Style</td>
+<td>MTL (Mouth-to-Lung)</td>
+</tr>
+<tr>
+<td>Compliance</td>
+<td>Fully TPD compliant, UK legal</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="tip-box">
+<strong>💡 Real-World Puff Reality:</strong> The 60,000 figure is the ceiling under ideal conditions. In real-world use with normal draw lengths, expect <strong>40,000–55,000 puffs</strong>. Even at the conservative end, you're getting <strong>65+× more puffs</strong> than a standard disposable.</div>
+</div>
+</div>
+<div class="section-divider"><br></div>
+<div class="product-layout">
+<div class="image-sticky"><img src="https://cdn.shopify.com/s/files/1/0652/2630/9881/files/bloody-bar-60k-puff-4-in-1-pod-kit-compatibility.webp?v=1794505812" alt="Bloody Bar 60K Puff 4-in-1 Pod Kit Compatibility"></div>
+<div class="content-scroll">
+<h2>How the 4-in-1 Twist System Works</h2>
+<p>This is the standout feature of the Bloody Bar 60K — and it's simpler than you think.</p>
+<p>The <strong>Bloody Bar 60K</strong> comes with <strong>four separate flavour chambers</strong> — each with its own 2ml prefilled pod and 10ml auto-refill container. The <strong>twist mechanism at the base</strong> lets you switch between four flavours instantly. No pod removal, no fumbling. Just twist and vape the other flavour.</p>
+<p>Why does this matter? <strong>Flavour fatigue is real</strong>. Vaping the same flavour for weeks gets old. The 4-in-1 system means you can alternate throughout the day or switch when one flavour stops feeling interesting.</p>
+<div class="section-divider"><br></div>
+<div class="image-sticky"><img src="https://cdn.shopify.com/s/files/1/0652/2630/9881/files/bloody-bar-60k-puff-4-in-1-pod-kit-setup-guide.webp?v=1794506094" alt="Bloody Bar 60K Puff 4-in-1 Pod Kit Setup Guide"></div>
+<h3>Step-by-Step Setup</h3>
+<ol>
+<li>
+<strong>Unbox your kit</strong> — check everything is included: device, four pods, four refill containers, and manual.</li>
+<li>
+<strong>Remove protective seals</strong> — take off all stickers and silicone bungs from pods and refill containers.</li>
+<li>
+<strong>Attach refills to pods</strong> — push each 10ml refill container firmly into the bottom of each 2ml pod until they click.</li>
+<li>
+<strong>Insert into device</strong> — slide all four assembled pod sets into the rotating chamber.</li>
+<li>
+<strong>Wait for priming</strong> — leave the device for <strong>2–3 minutes</strong> to allow the e-liquid to saturate the GEN II mesh coils.</li>
+<li>
+<strong>Inhale to vape</strong> — the Bloody Bar 60K is draw-activated. No buttons needed.</li>
+<li>
+<strong>Switch flavours</strong> — twist the base <strong>to select which pod you're drawing from</strong>. A small window shows which flavour is currently active.</li>
+<li>
+<strong>Charge when needed</strong> — plug in via USB-C when the battery indicator shows low.</li>
+</ol>
+<div class="tip-box">
+<strong>💡 Pro Tip: Priming is Everything</strong>
+<p>Giving each new pod <strong>2–3 minutes</strong> to saturate the coil makes a noticeable difference to flavour and coil life. Rushing this step is the #1 cause of burnt hits — even with GEN II mesh coils.</p>
+</div>
+<h3>What's in the Box?</h3>
+<ul>
+<li>1 × Bloody Bar 60K Rechargeable Device (650mAh)</li>
+<li>4 × 2ml Prefilled Pods (with GEN II mesh coils)</li>
+<li>4 × 10ml Auto-Refill Containers</li>
+<li>1 × USB-C Charging Cable</li>
+<li>1 × User Manual</li>
+</ul>
+<div class="note-box">
+<strong>📌 USB-C cable included!</strong> Unlike many other kits, the Bloody Bar 60K comes with a USB-C charging cable in the box.</div>
+</div>
+</div>
+<div class="section-divider"><br></div>
+<h2>Bloody Bar 60K vs Lost Mary Nera 30K vs Vylo Duo 35K</h2>
+<p>The <strong>Bloody Bar 60K</strong> offers <strong>more puffs (60,000 vs 30,000)</strong>, a <strong>4-in-1 twist flavour system</strong> with four flavours, a <strong>larger 48ml e-liquid capacity</strong> and a <strong>lower price</strong>, all with an OLED display.</p>
+<div class="table-wrapper comparison-table">
+<table>
+<tbody>
+<tr>
+<td><strong>Feature</strong></td>
+<td><strong>Bloody Bar 60K</strong></td>
+<td><strong>Lost Mary Nera 30K</strong></td>
+<td><strong>Vylo Duo 35K</strong></td>
+</tr>
+<tr>
+<td>Puff Count</td>
+<td><strong>60,000</strong></td>
+<td>30,000</td>
+<td>35,000</td>
+</tr>
+<tr>
+<td>Flavours</td>
+<td><strong>4-in-1 Twist</strong></td>
+<td>2 Pods</td>
+<td>2-in-1 Dual</td>
+</tr>
+<tr>
+<td>E-Liquid</td>
+<td><strong>48ml</strong></td>
+<td>24ml</td>
+<td>22ml</td>
+</tr>
+<tr>
+<td>Battery</td>
+<td>650mAh</td>
+<td>800mAh</td>
+<td>850mAh</td>
+</tr>
+<tr>
+<td>Display</td>
+<td><strong>OLED</strong></td>
+<td>Full View</td>
+<td>Stealth</td>
+</tr>
+<tr>
+<td>USB-C Cable</td>
+<td><strong>✅ Included</strong></td>
+<td>❌ Not Included</td>
+<td>❌ Not Included</td>
+</tr>
+<tr>
+<td>Price</td>
+<td><strong>£10.99 / 3 For £30</strong></td>
+<td>£11.99 / 3 For £33</td>
+<td>£11.99</td>
+</tr>
+<tr>
+<td>Cost Per Puff</td>
+<td><strong>~£0.00018</strong></td>
+<td>~£0.0004</td>
+<td>~£0.0003</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="note-box">
+<strong>🏆 Why Bloody Bar Wins:</strong> It's <strong>£1 cheaper</strong> at £10.99 (or £10 each on 3 for £30), gives <strong>double the puffs</strong>, a <strong>4-in-1 twist system</strong> with four flavours instead of two, <strong>more e-liquid (48ml vs 24ml)</strong>, an included <strong>USB-C cable</strong> and an <strong>OLED display</strong>.</div>
+<div class="section-divider"><br></div>
+<h2>Bloody Bar 60K Flavours</h2>
+<p>The Bloody Bar 60K comes in <strong>variety packs</strong>, giving you <strong>four flavours in one kit</strong>, one per pod. The 4-in-1 twist system lets you switch between them instantly.</p>
+<div style="text-align: center; margin: 15px 0;"><img src="https://cdn.shopify.com/s/files/1/0652/2630/9881/files/Bloody_Bar_60K_Puff_4-In-1_Pod_Kit_Flavours.jpg?v=1785515049" alt="Bloody Bar 60K Puff 4-In-1 Pod Kit Flavours" style="max-width: 100%; border-radius: 12px;"></div>
+<h3>Fruity &amp; Sweet Flavours</h3>
+<div class="flavour-grid">
+<div class="flavour-item">
+<strong>Berry Pack</strong>: Strawberry Raspberry Cherry Ice, Blueberry Sour Raspberry, Blueberry Raspberry, Blue Razz Ice.</div>
+<div class="flavour-item">
+<strong>Blueberry Pack</strong>: Mr Blue, Blueberry Raspberry, Blueberry Cherry Cranberry, Blueberry Sour Raspberry.</div>
+<div class="flavour-item">
+<strong>Cherry Pack</strong>: Cherry Ice, Fizzy Cherry, Strawberry Raspberry Cherry Ice, Blueberry Cherry Cranberry.</div>
+<div class="flavour-item">
+<strong>Strawberry Pack</strong>: Strawberry Kiwi, Strawberry Raspberry Cherry Ice, Strawberry Watermelon BGum, SKitz.</div>
+<div class="flavour-item">
+<strong>Fruit Pack</strong>: Watermelon Ice, Cherry Ice, Pineapple Ice, Strawberry Raspberry Cherry Ice.</div>
+<div class="flavour-item">
+<strong>Juicy Pack</strong>: Peach Mango, Tropical Punch Ice, Triple Mango, Pineapple Ice.</div>
+<div class="flavour-item">
+<strong>Tropical Pack</strong>: Tropical Punch Ice, Pineapple Ice, Cherry Ice, Strawberry Kiwi.</div>
+</div>
+<h3>Sour &amp; Tangy Flavours</h3>
+<div class="flavour-grid">
+<div class="flavour-item">
+<strong>Sour Pack</strong>: Lemon Lime, Pineapple Ice, Kiwi Passionfruit Guava, Strawberry Kiwi.</div>
+</div>
+<h3>Cool &amp; Fresh Flavours</h3>
+<div class="flavour-grid">
+<div class="flavour-item">
+<strong>Cool Pack</strong>: Fresh Mint, Fizzy Cherry, Pink Lemonade, Tropical Punch Ice.</div>
+</div>
+<h3>Mixed &amp; Special Choices</h3>
+<div class="flavour-grid">
+<div class="flavour-item">
+<strong>Special Pack</strong>: Mr Blue, Lemon Lime, Cherry Ice, Blueberry Raspberry.</div>
+<div class="flavour-item">
+<strong>Best Flavour Pack</strong>: The top flavours all in one pack, chosen from the best-sellers.</div>
+</div>
+<div class="note-box">
+<strong>🍃 All flavours are 20mg nic salt</strong> — the UK legal maximum. Each pod delivers a smooth throat hit and fast nicotine satisfaction.</div>
+<div class="section-divider"><br></div>
+<h2>Why Is It UK Legal? (The TPD Compliance Answer)</h2>
+<p>This is the most important part. High-puff vapes often raise red flags, but the <strong>Bloody Bar 60K is fully TPD compliant</strong> for the UK market.</p>
+<div class="table-wrapper">
+<table>
+<tbody>
+<tr>
+<td><strong>Feature</strong></td>
+<td><strong>Legal Requirement (TPD)</strong></td>
+<td><strong>Bloody Bar 60K Solution</strong></td>
+</tr>
+<tr>
+<td>Max Pod Size</td>
+<td>2ml max capacity</td>
+<td>Uses four separate 2ml pods that are TPD-compliant</td>
+</tr>
+<tr>
+<td>Total Nicotine Liquid</td>
+<td>No limit on total liquid, only the reservoir size</td>
+<td>Pods topped up by separate 10ml sealed refill containers</td>
+</tr>
+<tr>
+<td>Nicotine Strength</td>
+<td>20mg/ml max</td>
+<td>Uses 20mg Nic Salt, the legal maximum</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>In short: You can buy this kit with <strong>100% confidence</strong>. It's designed specifically to meet all UK safety and compliance rules.</p>
+<div class="warning-box">
+<strong>⚠️ Important:</strong> The Bloody Bar 60K is fully TPD compliant. Always check the packaging for authenticity. Buy from authorised UK retailers like Vape Online Store.</div>
+<div class="section-divider"><br></div>
+<h2>How to Use the Bloody Bar 60K</h2>
+<ul>
+<li>Insert a Bloody Bar 60K prefilled pod into the rotating chamber.</li>
+<li>
+<strong>Twist-to-switch</strong> flavours when you want something new — just twist the base.</li>
+<li>Recharge easily with <strong>USB-C charging</strong> (cable included).</li>
+<li>Monitor usage with the <strong>OLED display</strong> showing puff count and battery level.</li>
+<li>Replace with <a href="https://vapeonlinestore.co.uk/products/bloody-bar-60k-pods" target="_blank"><strong>Bloody Bar 60K refillable pods</strong></a> when needed.</li>
+</ul>
+<p>Simple, quick, and built for every vaper.</p>
+<div class="section-divider"><br></div>
+<h2>Wholesale — Buy in Bulk</h2>
+<p>Running a vape shop or stocking up for yourself? We've got you covered. The Bloody Bar 60K is available in multi-packs for even better value.</p>
+<div class="wholesale-box">
+<div class="wholesale-item">
+<strong>Single Kit</strong> <span class="price">£10.99</span>
+<p style="font-size: 0.9em; margin-top: 6px;">1 × device + 4 pods + refills + cable</p>
+</div>
+<div class="wholesale-item">
+<strong>Any 3 Kits</strong> <span class="price">£30</span>
+<p style="font-size: 0.9em; margin-top: 6px;">Mix and match deal, £10 per kit</p>
+<a href="https://vapeonlinestore.co.uk/collections/3-for-30-disposable-vapes" rel="noopener" style="display: inline-block; margin-top: 8px; padding: 8px 20px; background: #0053a0; color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; font-size: 0.9em;" target="_blank">Shop 3 For £30</a>
+</div>
+<div class="wholesale-item">
+<strong>Box of 5 — Bloody Bar 60k Puff Prefilled 4 In 1 Pod Vape Kit</strong> <span class="price">£47.99</span>
+<p style="font-size: 0.9em; margin-top: 6px;">5 × devices + 20 pods + refills + cables</p>
+<a href="https://vapeonlinestore.co.uk/products/box-of-5-bloody-bar-60k" rel="noopener" style="display: inline-block; margin-top: 8px; padding: 8px 20px; background: #0053a0; color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; font-size: 0.9em;" target="_blank">Shop Now</a>
+</div>
+<div class="wholesale-item">
+<strong>Box of 10 — Bloody Bar 60k Puff Prefilled 4 In 1 Pod Vape Kit</strong> <span class="price">£94.99</span>
+<p style="font-size: 0.9em; margin-top: 6px;">10 × devices + 40 pods + refills + cables</p>
+<a href="https://vapeonlinestore.co.uk/products/box-of-10-bloody-bar-60k" rel="noopener" style="display: inline-block; margin-top: 8px; padding: 8px 20px; background: #0053a0; color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; font-size: 0.9em;" target="_blank">Shop Now</a>
+</div>
+</div>
+<div class="note-box">
+<strong>📦 Wholesale Enquiries:</strong> For larger bulk orders or trade accounts, contact our wholesale team directly. We offer competitive pricing on all Bloody Bar 60K products.</div>
+<div class="section-divider"><br></div>
+<h2>Price &amp; Offers – VapeOnlineStore UK</h2>
+<ul>
+<li>
+<strong>Single Kit:</strong> <strong>£10.99</strong>
+</li>
+<li>
+<strong>Multibuy Deal:</strong> <a href="https://vapeonlinestore.co.uk/collections/3-for-30-disposable-vapes" target="_blank"><strong>Any 3 for £30</strong></a> (£10 per kit, save £2.97)</li>
+<li>
+<strong>Free Shipping:</strong> On orders over £40</li>
+<li>
+<strong>Replacement Pods:</strong> <a href="https://vapeonlinestore.co.uk/products/bloody-bar-60k-pods" title="Bloody Bar 60K Replacement Pods" target="_blank"><strong>Bloody Bar 60K Pods</strong></a> – £3.59 each</li>
+<li>
+<strong>USB-C Cable:</strong> Included in the box!</li>
+</ul>
+<div style="margin: 30px 0; padding: 25px; background: #f7faff; border-radius: 12px; border: 1px solid #dde9f5; text-align: center;">
+<p style="font-size: 1.2em; font-weight: bold; margin: 0; color: #d0021b;">🔥 Bloody Bar 60K: £10.99 | Any 3 For £30</p>
+<p style="margin: 8px 0 0 0;">Mix and match | Free UK delivery over £40</p>
+<div style="margin-top: 15px; display: flex; gap: 15px; justify-content: center; flex-wrap: wrap;"><a href="https://vapeonlinestore.co.uk/collections/bloody-bar" rel="noopener" style="display: inline-block; padding: 12px 30px; background: #0053a0; color: #fff; text-decoration: none; border-radius: 50px; font-weight: 600; border: none;" target="_blank">View All Bloody Bar Vapes</a></div>
+</div>
+<div class="note-box">
+<strong>💰 UK Vape Tax 2026 Note:</strong> The e-liquid in this kit (48ml total) is subject to the new Vaping Products Duty at £2.20 per 10ml. However, the <strong>hardware (battery device) is NOT taxed</strong> — only the liquid. Vape Online Store ensures full compliance with HMRC regulations.</div>
+<div class="section-divider"><br></div>
+<h2 style="margin-bottom: 10px;">Frequently Asked Questions</h2>
+<div class="faq-accordion">
+<details open="">
+<summary>
+<h4>What is the battery life of the Bloody Bar 60K vape kit?</h4>
+</summary>
+<div class="faq-answer">
+<p>It has a <strong>650mAh rechargeable battery</strong> with <strong>USB-C charging</strong>. You can enjoy hours of vaping before the next charge. The OLED display shows battery level in real time.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>How do I switch flavours on the Bloody Bar 60K?</h4>
+</summary>
+<div class="faq-answer">
+<p>The <strong>Bloody Bar 60K twist-to-switch</strong> design lets you turn the base and instantly switch between <strong>four different flavours</strong>. A small window shows which flavour is currently active.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>Can I refill the pods on the Bloody Bar 60K?</h4>
+</summary>
+<div class="faq-answer">
+<p>Yes, you get <strong>4×2ml prefilled pods</strong> and <strong>4×10ml refill containers</strong>. That's a total of <strong>48ml e-liquid capacity</strong> across four flavours. The refill containers auto-feed the pods.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>Is the Bloody Bar 60K eco-friendly?</h4>
+</summary>
+<div class="faq-answer">
+<p>Yes, because it is <strong>rechargeable and refillable</strong>. This makes it better than a <strong>high puff disposable replacer</strong>. You only replace the pods, not the whole device.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>What type of vaping is supported?</h4>
+</summary>
+<div class="faq-answer">
+<p>It is a <strong>Bloody Bar 60K MTL vape</strong> with smooth nicotine salt e-liquid. Perfect for <strong>Mouth to Lung</strong> users who want a cigarette-like draw.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>How many puffs does the Bloody Bar 60K actually give?</h4>
+</summary>
+<div class="faq-answer">
+<p>The Bloody Bar 60K offers up to <strong>60,000 puffs</strong> under ideal conditions. In real-world use with normal draw lengths, expect <strong>40,000–55,000 puffs</strong>. Still excellent longevity that far exceeds standard disposables.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>Is the Bloody Bar 60K TPD compliant?</h4>
+</summary>
+<div class="faq-answer">
+<p>Yes. The Bloody Bar 60K is <strong>fully TPD compliant</strong> and meets all UK regulations. It uses four separate 2ml pods, 20mg nic salt, and separate refill containers — making it completely legal in the UK.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>What is the Bloody Bar 60K price?</h4>
+</summary>
+<div class="faq-answer">
+<p>The Bloody Bar 60K price is <strong>£10.99</strong> at <strong>Vape Online Store</strong>, or <strong>any 3 for £30</strong> on the mix and match deal (£10 per kit). Free UK delivery on orders over £40.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>Can I buy replacement pods for Bloody Bar 60K?</h4>
+</summary>
+<div class="faq-answer">
+<p>Yes. <strong>Bloody Bar 60K replacement pods</strong> are available for £3.59 each. Each replacement pod set gives you another 60,000 puffs across four flavours.</p>
+</div>
+</details>
+<details open="">
+<summary>
+<h4>Does the Bloody Bar 60K come with a USB-C cable?</h4>
+</summary>
+<div class="faq-answer">
+<p>Yes! Unlike many other kits, the Bloody Bar 60K comes with a <strong>USB-C charging cable</strong> included in the box.</p>
+</div>
+</details>
+</div>
+<div style="margin: 40px 0 20px 0; padding: 20px; background: #fafafa; border-radius: 12px; text-align: center; border: 1px solid #e8e8e8;">
+<p style="margin-bottom: 10px;"><strong>🔄 Need replacement pods?</strong> Grab the <a href="https://vapeonlinestore.co.uk/products/bloody-bar-60k-pods" rel="noopener" target="_blank"><strong>Bloody Bar 60K Replacement Pods</strong></a> to keep your device running.</p>
+<p style="margin: 0;">Explore the full <strong><a href="https://vapeonlinestore.co.uk/collections/bloody-bar" target="_blank">Bloody Bar Vapes</a> range at Vape Online Store</strong> for more devices and flavours.</p>
+</div>
+</div>
