@@ -48,7 +48,7 @@ canvas{position:fixed;inset:0;z-index:1;pointer-events:none}
 <canvas id="cf"></canvas>
 <main>
   <h1 id="title">Sai, a surprise is waiting</h1>
-  <p class="hint" id="hint">Tap the box to open it</p>
+  <p class="hint" id="hint">A surprise from Charan. Tap the box to open it</p>
   <button id="box" aria-label="Open the surprise box">
     <span class="lid"><span class="bow"><i></i><i></i></span></span>
     <span class="base"></span>
@@ -74,7 +74,7 @@ const W=[
  ["📜","Terms of friendship: unlimited alcohol, zero judgment about your age, lifetime late-night chats. No refunds, Sai."],
  ["⏳","Many years, many stories, many crazy days. Algorithms change every week. Our friendship never needed an update."],
  ["🤝","Good days or bad days, wins or losses, rich or broke, whatever the situation, I'll be with you. Forever. That's not a promise, it's a fact."],
- ["❤️","Happy Birthday, Sai. Thank you for being my brother from another mother. Here's to many more years of us. Love you, man!"]
+ ["❤️","Happy Birthday, Sai. Thank you for being my brother from another mother. Here's to many more years of us. Love you, man! — Charan"]
 ];
 const $=id=>document.getElementById(id);
 const box=$('box'),card=$('card');
@@ -90,7 +90,7 @@ function show(){
 box.addEventListener('click',()=>{
   if(box.classList.contains('open'))return;
   box.classList.add('open');box.setAttribute('aria-label','Opened surprise box');
-  $('hint').textContent='';$('title').textContent='Happy Birthday, Sai!';
+  $('hint').textContent='With love, from Charan';$('title').textContent='Happy Birthday, Sai!';
   burst(180);
   setTimeout(()=>{box.style.display='none';card.classList.add('show');show();$('next').focus()},700);
 });
