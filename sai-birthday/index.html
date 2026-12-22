@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Surprise box for Sai</title>
+<meta name="claude:search" content="An interactive birthday surprise box for a friend named Sai. Tap the wrapped gift and the lid pops off with confetti, then birthday wishes appear one by one as cards. Looks like a bright red greeting card with a gold gift box and white ribbon. Also called an e-card, digital gift or birthday greeting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#d0102c,#5a0614);--ink:#fff;--gold:#ffc83d;--gold2:#e9a514;--rib:#fff}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Baloo 2",system-ui,sans-serif;overflow:hidden;display:grid;place-items:center;text-align:center}
+main{position:relative;z-index:2;width:min(92vw,560px);display:grid;justify-items:center;gap:18px;padding:16px}
+h1{font-size:clamp(32px,8vw,52px);line-height:1.05;margin:0;font-weight:800}
+.hint{margin:0;font-size:18px;opacity:.9}
+#box{position:relative;width:220px;height:210px;border:0;background:none;padding:0;cursor:pointer;margin-top:30px;animation:wob 1.6s ease-in-out infinite}
+#box:focus-visible{outline:3px solid #fff;outline-offset:10px;border-radius:12px}
+.base{position:absolute;bottom:0;left:10px;width:200px;height:150px;background:var(--gold);border-radius:6px 6px 12px 12px;box-shadow:inset 0 -14px 0 var(--gold2)}
+.base::after{content:"";position:absolute;left:50%;top:0;width:34px;height:100%;transform:translateX(-50%);background:var(--rib)}
+.lid{position:absolute;top:30px;left:0;width:220px;height:46px;background:var(--gold);border-radius:8px;box-shadow:inset 0 -10px 0 var(--gold2);transition:transform .8s cubic-bezier(.3,1.6,.5,1),opacity .8s}
+.lid::after{content:"";position:absolute;left:50%;top:0;width:34px;height:100%;transform:translateX(-50%);background:var(--rib)}
+.bow{position:absolute;left:50%;top:-34px;transform:translateX(-50%);width:110px;height:40px}
+.bow i{position:absolute;bottom:0;width:52px;height:38px;border:10px solid var(--rib);border-radius:50% 50% 50% 50%}
+.bow i:first-child{left:0;transform:rotate(-20deg)}.bow i:last-child{right:0;transform:rotate(20deg)}
+#box.open{animation:none;cursor:default}
+#box.open .lid{transform:translate(70px,-170px) rotate(38deg);opacity:0}
+#card{display:none;background:#fff;color:#2a0a10;border-radius:20px;padding:28px 24px 22px;width:100%;box-shadow:0 18px 50px rgba(0,0,0,.3);animation:up .6s ease-out}
+#card.show{display:block}
+#emo{font-size:46px;line-height:1}
+#wish{font-size:clamp(19px,4.6vw,23px);font-weight:600;margin:12px 0 18px;min-height:5.2em;display:grid;place-items:center}
+#wish.pop{animation:pop .45s ease-out}
+.row{display:flex;gap:10px;justify-content:center;align-items:center;flex-wrap:wrap}
+button.btn{font:700 17px "Baloo 2",sans-serif;min-height:44px;padding:0 22px;border-radius:999px;border:0;background:#d0102c;color:#fff;cursor:pointer}
+button.btn.ghost{background:#fde6ea;color:#d0102c}
+button.btn:focus-visible{outline:3px solid #ffc83d;outline-offset:3px}
+#count{font-size:14px;color:#8a5a62}
+canvas{position:fixed;inset:0;z-index:1;pointer-events:none}
+@keyframes wob{0%,100%{transform:rotate(0)}20%{transform:rotate(-5deg)}40%{transform:rotate(5deg)}60%{transform:rotate(-3deg)}80%{transform:rotate(2deg)}}
+@keyframes up{from{transform:translateY(40px);opacity:0}to{transform:none;opacity:1}}
+@keyframes pop{0%{transform:scale(.85);opacity:0}100%{transform:none;opacity:1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<canvas id="cf"></canvas>
+<main>
+  <h1 id="title">Sai, a surprise is waiting</h1>
+  <p class="hint" id="hint">Tap the box to open it</p>
+  <button id="box" aria-label="Open the surprise box">
+    <span class="lid"><span class="bow"><i></i><i></i></span></span>
+    <span class="base"></span>
+  </button>
+  <div id="card" role="region" aria-live="polite">
+    <div id="emo">🎉</div>
+    <p id="wish"></p>
+    <div class="row">
+      <button class="btn ghost" id="prev">Back</button>
+      <button class="btn" id="next">Next wish</button>
+    </div>
+    <p id="count"></p>
+  </div>
+</main>
+<script>
+{
+const W=[
+ ["🎂","Happy Birthday, Sai! Today the world celebrates the day it got a little more awesome."],
+ ["🗞️","BREAKING NEWS: Scientists confirm Sai is officially one year cooler. Experts are not surprised."],
+ ["🎮","LEVEL UP! Sai has unlocked a new year. New skills: more wisdom, better jokes and +100 charm."],
+ ["📜","Terms of friendship: unlimited cake, zero judgment about your age, lifetime late-night chats. No refunds, Sai."],
+ ["🙏","I'm not wishing you a happy birthday. I'm thanking life for giving me a friend like you. Okay fine, happy birthday too."],
+ ["🌟","May this year bring you big wins, good health, crazy adventures and zero boring days."],
+ ["❤️","Thanks for every laugh, every bit of help and every memory. Here's to many more, Sai. Happy Birthday, my friend!"]
+];
+const $=id=>document.getElementById(id);
+const box=$('box'),card=$('card');
+let i=0;
+function show(){
+  $('emo').textContent=W[i][0];
+  const w=$('wish');w.textContent=W[i][1];
+  w.classList.remove('pop');void w.offsetWidth;w.classList.add('pop');
+  $('count').textContent=`Wish ${i+1} of ${W.length}`;
+  $('prev').style.visibility=i?'visible':'hidden';
+  $('next').textContent=i===W.length-1?'Celebrate again 🎉':'Next wish';
+}
+box.addEventListener('click',()=>{
+  if(box.classList.contains('open'))return;
+  box.classList.add('open');box.setAttribute('aria-label','Opened surprise box');
+  $('hint').textContent='';$('title').textContent='Happy Birthday, Sai!';
+  burst(180);
+  setTimeout(()=>{box.style.display='none';card.classList.add('show');show();$('next').focus()},700);
+});
+$('next').addEventListener('click',()=>{if(i===W.length-1){i=0;burst(220)}else{i++;burst(40)}show()});
+$('prev').addEventListener('click',()=>{if(i>0){i--;show()}});
+addEventListener('keydown',e=>{if(!card.classList.contains('show'))return;if(e.key==='ArrowRight')$('next').click();if(e.key==='ArrowLeft')$('prev').click()});
+
+const cv=$('cf'),cx=cv.getContext('2d');let P=[],run=false;
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+function size(){cv.width=innerWidth*devicePixelRatio;cv.height=innerHeight*devicePixelRatio;cx.setTransform(devicePixelRatio,0,0,devicePixelRatio,0,0)}
+size();addEventListener('resize',size);
+const C=['#ffc83d','#ffffff','#ff8fa3','#7ee0c3','#ffe9a8'];
+function burst(n){
+  if(reduce)return;
+  for(let k=0;k<n;k++)P.push({x:innerWidth/2,y:innerHeight*.45,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,s:Math.random()*7+4,r:Math.random()*6,vr:(Math.random()-.5)*.3,c:C[k%C.length],l:160});
+  if(!run){run=true;requestAnimationFrame(tick)}
+}
+function tick(){
+  cx.clearRect(0,0,innerWidth,innerHeight);
+  P=P.filter(p=>p.l-->0&&p.y<innerHeight+20);
+  for(const p of P){p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.r+=p.vr;cx.save();cx.translate(p.x,p.y);cx.rotate(p.r);cx.fillStyle=p.c;cx.fillRect(-p.s/2,-p.s/4,p.s,p.s/2);cx.restore()}
+  if(P.length)requestAnimationFrame(tick);else run=false;
+}
+}
+</script>
+</body>
+</html>
