@@ -279,3 +279,7 @@ Raj's own list of pages to build links to. Use these alongside the GSC tiers abo
 - https://vapeonlinestore.co.uk/products/iceberg-nicotine-pouches
 - https://vapeonlinestore.co.uk/products/killa-nicotine-pouches
 - https://vapeonlinestore.co.uk/products/buy-pablo-nicotine-pouches
+
+## Outreach email rule (Raj, 25 Dec 2026)
+
+First outreach emails contain NO links and NO URLs at all, not even vapeonlinestore.co.uk. Use the name "Vape Online Store" only. Links, Doc links and the domain go in later emails, after the admin replies.
