@@ -156,3 +156,126 @@ Not in the wholesale collection but selling strongly as bulk: Box of 10 Crystal 
 - Hayati collection https://vapeonlinestore.co.uk/collections/hayati-pro-max-disposable-vapes - anchor "Hayati vapes".
 - Wholesale https://vapeonlinestore.co.uk/collections/wholesale-vapes - fits business news sites.
 - SKE Crystal CL6000 is being discontinued: do not link it.
+
+## Raj's priority target list (added 25 Dec 2026, more coming)
+
+Raj's own list of pages to build links to. Use these alongside the GSC tiers above. Rotate: every page gets 1 link before any page gets a 2nd. Coils and empty pods suit vape/tech blogs; nicotine pouches suit men's lifestyle. Track each placed link in the 'Link Targets' tab of the tracker (Google Sheet 1oJ3XaWG0QZZI7BDVR4W1YIlDuuMZmcRBCwpLH_d_23E).
+
+### Prefilled kits (11)
+
+- https://vapeonlinestore.co.uk/collections/hayati-pro-max-disposable-vapes
+- https://vapeonlinestore.co.uk/products/lost-mary-nera-30k
+- https://vapeonlinestore.co.uk/products/lost-mary-bm6000
+- https://vapeonlinestore.co.uk/products/hayati-pro-ultra
+- https://vapeonlinestore.co.uk/products/hayati-pro-max-plus-6000
+- https://vapeonlinestore.co.uk/products/pyne-pod-click-50k
+- https://vapeonlinestore.co.uk/products/ivg-smart-max-10k
+- https://vapeonlinestore.co.uk/products/ivg-pro-10000
+- https://vapeonlinestore.co.uk/products/hyola-ultra-30k
+- https://vapeonlinestore.co.uk/products/crystal-pro-cp-10k
+- https://vapeonlinestore.co.uk/products/hyola-pro-max-8000
+
+### Prefilled / replacement pods (12)
+
+- https://vapeonlinestore.co.uk/products/oxva-xlim-v3-pods
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-pods-pack-of-2
+- https://vapeonlinestore.co.uk/products/aspire-gotek-x-replacement-pods
+- https://vapeonlinestore.co.uk/products/lost-mary-nera-15k-puffs-prefilled-replacement-pods
+- https://vapeonlinestore.co.uk/products/hayati-pro-max-plus-6000-replacement-pods
+- https://vapeonlinestore.co.uk/products/hayati-pro-ultra-plus-pods
+- https://vapeonlinestore.co.uk/products/ivg-smart-max-pods
+- https://vapeonlinestore.co.uk/products/ivg-pro-12-prefilled-replacement-pods
+- https://vapeonlinestore.co.uk/products/pyne-pod-click-10000-puffs-replacement-pods
+- https://vapeonlinestore.co.uk/products/crystal-pro-cp-10k-pods
+- https://vapeonlinestore.co.uk/products/ske-600-pro-pre-filled-pods
+- https://vapeonlinestore.co.uk/products/hyola-pro-max-8000-prefilled-replacement-pods
+
+### Nic salts (5)
+
+- https://vapeonlinestore.co.uk/products/hayati-pro-max-nic-salts-10ml-e-liquid
+- https://vapeonlinestore.co.uk/products/elfliq-10ml-e-liquid-nic-salts
+- https://vapeonlinestore.co.uk/products/bar-juice-5000
+- https://vapeonlinestore.co.uk/products/ske-crystal-salts-10ml
+- https://vapeonlinestore.co.uk/products/elux-legend-10ml-nic-salts
+
+### Refillable pod kits (15)
+
+- https://vapeonlinestore.co.uk/products/aspire-gotek-x-pod-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-4-pod-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-pro-pod-kit
+- https://vapeonlinestore.co.uk/products/aspire-gotek-pro-kit
+- https://vapeonlinestore.co.uk/products/oxva-xlim-sq-pro-pod-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-luxe-x-pro-vape-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-armour-s-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-vape-mini-pod-kit-xros
+- https://vapeonlinestore.co.uk/products/elf-bar-elfa-pro-pod-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-2-pod-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-3-vape-kit
+- https://vapeonlinestore.co.uk/products/oxva-xlim-pro-2-pod-vape-kit
+- https://vapeonlinestore.co.uk/products/elf-bar-elfx-pod-kit
+- https://vapeonlinestore.co.uk/products/oxva-nexlim-pod-vape-kit
+- https://vapeonlinestore.co.uk/products/vaporesso-luxe-xr-kit
+
+### Empty refillable pods (19)
+
+- https://vapeonlinestore.co.uk/products/vaporesso-luxe-x-replacement-pods
+- https://vapeonlinestore.co.uk/products/argus-replacement-pods-by-voopoo
+- https://vapeonlinestore.co.uk/products/oxva-nexlim-replacement-pods
+- https://vapeonlinestore.co.uk/products/luxe-q-replacement-pods-by-vaporesso
+- https://vapeonlinestore.co.uk/products/innokin-vcap-replacement-pods
+- https://vapeonlinestore.co.uk/products/smok-rpm-2-pods
+- https://vapeonlinestore.co.uk/products/smok-nord-2-rpm-replacement-pods
+- https://vapeonlinestore.co.uk/products/oxva-vprime-replacement-pods
+- https://vapeonlinestore.co.uk/products/aspire-cyber-s-x-tsx-replacement-pods
+- https://vapeonlinestore.co.uk/products/voopoo-vthru-pods-pack-of-2
+- https://vapeonlinestore.co.uk/products/voopoo-ito-replacement-pods
+- https://vapeonlinestore.co.uk/products/smok-novo-x-replacement-pods
+- https://vapeonlinestore.co.uk/products/novo-2-replacement-pods-by-smok
+- https://vapeonlinestore.co.uk/products/smok-nord-4-replacement
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-x-replacement-pod-cartridges
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-replacement-pods
+- https://vapeonlinestore.co.uk/products/voopoo-vinci-replacement-pods
+- https://vapeonlinestore.co.uk/products/vaporesso-vibe-dual-smart-replacement-pods
+- https://vapeonlinestore.co.uk/products/vaporesso-xros-corex-3-0-replacement-pods
+
+### Coils (31)
+
+- https://vapeonlinestore.co.uk/products/vaporesso-gtx-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-x-replacement-coils
+- https://vapeonlinestore.co.uk/products/innokin-jem-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-replacement-coils
+- https://vapeonlinestore.co.uk/products/aspire-pockex-coils-5-pack
+- https://vapeonlinestore.co.uk/products/zenith-plexus-z-coils-by-innokin
+- https://vapeonlinestore.co.uk/products/nord-pro-coils-smok
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-dw60-replacement-coils
+- https://vapeonlinestore.co.uk/products/bp-replacement-coils-by-aspire
+- https://vapeonlinestore.co.uk/products/smok-rpm-replacement-coils
+- https://vapeonlinestore.co.uk/products/aspire-af-mesh-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/gti-replacement-mesh-coils-5-pack-by-vaporesso
+- https://vapeonlinestore.co.uk/products/smok-rpm-2-coils
+- https://vapeonlinestore.co.uk/products/innokin-zenith-replacement-coils
+- https://vapeonlinestore.co.uk/products/zenith-z-coils-5-pack-by-innokin
+- https://vapeonlinestore.co.uk/products/smok-tfv18-replacement-coils
+- https://vapeonlinestore.co.uk/products/lp1-replacement-coils-by-smok
+- https://vapeonlinestore.co.uk/products/smok-rpm-3-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/nautilus-bvc-coil-by-aspire
+- https://vapeonlinestore.co.uk/products/geekvape-m-series-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/aspire-nautilus-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/smok-g16-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/geekvape-p-series-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/uwell-valyrian-2-coils-pack-of-2
+- https://vapeonlinestore.co.uk/products/rgc-replacement-coils-by-smok
+- https://vapeonlinestore.co.uk/products/odan-replacement-coils-by-aspire
+- https://vapeonlinestore.co.uk/products/voopoo-pnp-tw-replacement-coil
+- https://vapeonlinestore.co.uk/products/caliburn-g-replacement-coils-by-uwell
+- https://vapeonlinestore.co.uk/products/prism-s-t20s-coils-5-pack-by-innokin
+- https://vapeonlinestore.co.uk/products/innokin-prism-t18e-coils-pack-of-5
+- https://vapeonlinestore.co.uk/products/vaporesso-gt-coils-pack-of-3
+
+### Nicotine pouches (5)
+
+- https://vapeonlinestore.co.uk/products/poke-nicotine-pouches
+- https://vapeonlinestore.co.uk/products/zyn-nicotine-pouches
+- https://vapeonlinestore.co.uk/products/iceberg-nicotine-pouches
+- https://vapeonlinestore.co.uk/products/killa-nicotine-pouches
+- https://vapeonlinestore.co.uk/products/buy-pablo-nicotine-pouches
